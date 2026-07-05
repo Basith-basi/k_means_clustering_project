@@ -1,0 +1,21 @@
+{
+  "k": 2,
+  "silhouette_score": 0.326,
+  "inertia": 1930.76,
+  "mean_stability_ari": 1.0,
+  "n_customers": 600,
+  "segments": {
+    "0": {
+      "segment_name": "Premium Loyalists",
+      "n_customers": 196,
+      "pct_of_base": 32.7,
+      "recommended_action": "Protect with VIP perks, early access, and a dedicated retention track."
+    },
+    "1": {
+      "segment_name": "Budget-Conscious Occasionals",
+      "n_customers": 404,
+      "pct_of_base": 67.3,
+      "recommended_action": "Use low-cost re-engagement (email, limited-time discounts) rather than heavy investment."
+    }
+  }
+}

@@ -1,0 +1,3 @@
+cluster,annual_income,spending_score,purchase_frequency_per_month,tenure_months,age,n_customers,pct_of_base,segment_name,recommended_action
+0,61921.3,76.0,9.8,28.6,38.7,196,32.7,Premium Loyalists,"Protect with VIP perks, early access, and a dedicated retention track."
+1,51713.1,33.0,3.0,11.1,37.9,404,67.3,Budget-Conscious Occasionals,"Use low-cost re-engagement (email, limited-time discounts) rather than heavy investment."
